@@ -1,14 +1,62 @@
 # Getting Started
-### So you just opened the Toolbox for the first time! You'll be greeted with something similar to the image below. 
+### So you just opened the Toolbox for the first time! You'll be greeted with something similar to the image below:
 
 <img width="951" height="635" alt="image" src="https://github.com/user-attachments/assets/cd7506e1-85d8-4fbd-9fa4-442f5332955b" />
 
-First thing to note is our panel in the middle and that dialog. Upon clicking that 'Create Server/Db Connection' button, you'll be greeted with a popup window pictured in the second image.
+**First thing to note is our panel in the middle and that dialog. Upon clicking that 'Create Server/Db Connection' button, you'll be greeted with a popup window pictured in the second image.**
 
-
+## Creating a Connection
 <img width="698" height="441" alt="image" src="https://github.com/user-attachments/assets/948fccf5-5a57-4112-9997-c99a3768aedf" />
 
+**Server**: Since my SQL Server instance is hosted locally, I can enter 'localhost'. If I were on another machine/network, I would have to type in my public IP address.
+
+Server Alias: You can leave blank if you'd like to show the actual server address, otherwise this will display on UI.
+
+**Database**: Name of the Database to be created/connected to. This should only ever be an already built NBA database, or one that does not yet exist and needs to be built.
+* **Create Database?**: If the database doesn't exist, check this box. If input doesn't match actual db status, program will adjust accordingly.
+  *  For example, if the database 'NBA' already exists, and I try to create it again, Toolbox will instead connect and notify that db already exists.
+* **Set as Default Db**: If checked, Toolbox will connect to this database on launch.
+* **Use Windows Authentication**: If hosting locally, you should be able to check this box. If connecting remotely, Username and PW are required
+
+**Username**: Username for account with permissions on specified server
+
+**Password**: Password for said account
+
+Below are two examples of how I'd connect to the same server and database, the first being from my local machine and the second being a remote connection. In these examples, the 'NBAdbToolbox0804' db **DOES NOT** exist.
+
+<img width="286" height="446" alt="image" src="https://github.com/user-attachments/assets/bc6c96ff-ee3b-40db-8930-f83f69c00318" />
+<img width="286" height="446" alt="image" src="https://github.com/user-attachments/assets/8ce77256-bb67-4d47-a2d2-664c9fb7d8b7" />
+
+## Build your Database!
+We've now connected to the server and need to build our database. Hopefully, your program should look similar to mine.
+
+<img width="951" height="635" alt="image" src="https://github.com/user-attachments/assets/da7dc1c1-3383-4f1a-974f-132c607360f7" />
+
+This one is easy, just click the 'Build Database' button and the Toolbox will execute [build.sql](https://github.com/jakesjordan00/NBAdbToolbox/blob/master/Content/build.sql). The account you're using should be an admin on your server and have permissions on master to get this done. Following this step, we are ready to populate our database!
+
+
 # Database Utilities
+<img width="951" height="635" alt="image" src="https://github.com/user-attachments/assets/23ad3dbd-64b8-4f3c-b80d-ccb9b4418041" />
+
+Within the Toolbox, the dialog sequence will guide you through the Database Utilities section, but I'll note some important callouts here. As of writing, you need to download the [data files](https://github.com/jakesjordan00/NBAdbToolbox/tree/master/Content/Historic%20Data) for each particular season before you're able to populate it. For 2019-2024 (and onwards), this isn't technically necessary as the Boxscore and PlayByPlay data is made available via endpoint and I could get away with a hardcoded list of GameIDs, but having the data files downloaded acts as a redundancy to any missing data. I'll cover the "missing data" in further detail in another section.
+
+## Populate Season Data
+First, select one or multiple seasons in which you'd like to populate, then click 'Populate Db'. 
+
+<img width="414" height="182" alt="image" src="https://github.com/user-attachments/assets/bd98a57d-7354-4a0f-8f9d-02b86a699415" />
+
+Hovering over any underline text will show a popup definition, which I will cover next. If using the Toolbox for the first time, I would recommend using the data files first as they populate legitimately 5x faster. (~1.5 minutes for data file vs ~6.5-10 min for endpoints per season on my computer)
+* Source: 1996-2018 is sourced from data files **_ONLY_**. 2019-2024 can be sourced by either.
+* Data Files:
+  * Populates much faster than endpoints
+  * Data gathered from NBA game pages
+  * Valid source for all seasons
+  * Has more information, but is of lesser detail than data gathered from endpoints
+    * For example, it contains less non-critical PlayByPlay information for each row.
+* Endpoints:
+  * Data gathered from NBA endpoints
+  * Valid source for 2019-2024 and onwards. 2019 is missing a batch of games for whatever reason, unrelated to the season stoppage. This is accounted for and all missing data is fully populated via data files for anything not available at the expected NBA endpoint.
+  * Data has more detail per row for PlayByPlay and Boxscore
 
 # Library
 
