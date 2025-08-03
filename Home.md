@@ -8,7 +8,7 @@ Using SQL Server, NBAdbToolbox is a program that allows users to create, build a
 * Refreshes database with live game data while season/games are in play
 * Populates all Player Transaction data (Trades/Signings/Waives) since 2015
 * Downloads Data Files for 1996-2024 Seasons
-* [Shows beginner queries for users to learn data structure and table relationships with tangible, real-world examples.](https://www.youtube.com/watch?v=BgG4zdMGM2o)
+* Shows beginner queries for users to learn data structure and table relationships with tangible, real-world examples. [One minute video demo](https://www.youtube.com/watch?v=BgG4zdMGM2o)
 
 # Purpose
 I created the NBAdbToolbox with the idea of "democratizing" NBA game data in a queryable format, with true data integrity.
