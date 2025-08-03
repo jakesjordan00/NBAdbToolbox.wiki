@@ -58,6 +58,9 @@ Hovering over any underline text will show a popup definition, which I will cove
   * Valid source for 2019-2024 and onwards. 2019 is missing a batch of games for whatever reason, unrelated to the season stoppage. This is accounted for and all missing data is fully populated via data files for anything not available at the expected NBA endpoint.
   * Data has more detail per row for PlayByPlay and Boxscore
 
+## Download Data Files
+Select one or multiple seasons and click the 'Download' button to download each season's data files from [this repo](https://github.com/jakesjordan00/NBAdbToolbox/tree/master/Content/Historic%20Data) and save them to your Toolbox's Historic Data folder.
+
 # Library
 
 
