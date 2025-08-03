@@ -1,1 +1,5 @@
-Welcome to the NBAdbToolbox wiki!
+# Introduction
+
+
+# Purpose
+I created the NBAdbToolbox with the idea of "democratizing" NBA game data in a queryable format, with true data integrity. Back in 2022, I wanted to track down NBA data to learn and enhance my SQL skills, but the program I was using to pull the data [(link)](https://github.com/mpope9/nba-sql/wiki) seemed to arbitrarily miss lots of records and there wasn't any visibility regarding the truth of my data. Over the months and years, I ended up finding publicly available endpoints from the NBA for Boxscore and PlayByPlay for the 2019 season and onward and used skills I picked up in C# to parse and transform the data myself. I've spent the time since then working on what interested me with the data; from [finding the likelihood of a certain player scoring the first basket of a game](https://raw.githubusercontent.com/jakesjordan00/NBAdb/refs/heads/master/Documentation/First%20Baskets.PNG), to [analyzing players trends and deviations across stat categories](https://github.com/jakesjordan00/NBAdb/blob/master/Trend%20Deviations/Player%20Z-Score%20Devations.xlsx), and even creating [video edits](https://www.youtube.com/shorts/IeVluFznpe8) using a Game Search feature I created and PlayByPlay data to find shots I wanted.
