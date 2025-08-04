@@ -64,14 +64,25 @@ Select one or multiple seasons and click the 'Download' button to download each 
 ## Refresh Current Data
 Clicking 'Refresh Data' will use the [Schedule League V2_1 Endpoint](https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_1.json) to find any games that have been played or started since the last data load or refresh and insert the data for them into our db. Non-functional during offseason.
 
-## Repair Incomplete Seasons
-
 ## Database Overview
 Clicking anywhere on the Database Overview panel will expand or minimize the Overview section. For each populated Season, the expanded Overview shows Entity or the Game and Row counts of 10 tables in our db: Game, Team, Arena, Player, Official, PlayerBox, TeamBox, PlayByPlay, StartingLineups, and TeamBoxLineups.
 <img width="1013" height="268" alt="demo" src="https://github.com/user-attachments/assets/92eecada-4548-4272-b17c-eb5ecc9065e4" />
 
+If there is a mismatch in Game/Entity or Row count for any table, the Season will be highlighted yellow or red and the table in question will have the incorrect values highlighted red. In the example below, we have all Games in the 2024 season, but we are missing rows somewhere in PlayByPlay.
+
+<img width="380" height="134" alt="image" src="https://github.com/user-attachments/assets/c7febd49-7f3a-48cc-9bc6-b20b84fbc9c2" />
+<img width="245" height="105" alt="image" src="https://github.com/user-attachments/assets/f2e77a36-ca77-40b4-b70a-26d8f8edd368" />
+
+## Repair Incomplete Seasons
+After opening Database Overview, if there are any populated Seasons missing data, the 'Repair Db' button will be enabled. To determine if a Season is missing data, a query is run that pulls the row and Game/Entity counts for each table and compares each to a hashset containing the expected values for each respective Season and table.
+
+Clicking 'Repair Db' will initiate by getting the misaligned Seasons and tables and determining if it's missing a full game or more, or just missing parts of a game(s). Depending on the source you chose when loading that season, it will read the data file or hit the endpoint(s) to retrieve any missing data, then insert into each respective table missing data.
+
+As of 08/04/2025, still a work in progress. Ideally, this is made to quickly fix any seasons pulled via Endpoint. If missing a large portion of the season, I'd recommend just trying to populate again; that should resolve most issues.
+
 ## Load Player Movement Data
+Clicking the 'Load Transactions' button will insert all Player trades, signings and waives since July 2015 using the [NBA Player Movement endpoint](https://stats.nba.com/js/data/playermovement/NBA_Player_Movement.json). 
 
 # Library
-
+The Library section is there to help new users get the hang of the data structure by demonstrating some basic joins with tangible, real-world examples.
 
