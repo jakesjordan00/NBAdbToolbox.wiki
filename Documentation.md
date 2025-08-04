@@ -67,7 +67,7 @@ Clicking 'Refresh Data' will use the [Schedule League V2_1 Endpoint](https://cdn
 ## Repair Incomplete Seasons
 
 ## Database Overview
-Clicking anywhere on the Database Overview panel will expand or minimize the Overview section.
+Clicking anywhere on the Database Overview panel will expand or minimize the Overview section. The expanded Overview shows Entity or Game/Row counts for 10 of the tables in our db: 
 
 ## Load Player Movement Data
 
