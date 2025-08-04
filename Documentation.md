@@ -68,6 +68,7 @@ Clicking 'Refresh Data' will use the [Schedule League V2_1 Endpoint](https://cdn
 
 ## Database Overview
 Clicking anywhere on the Database Overview panel will expand or minimize the Overview section. For each populated Season, the expanded Overview shows Entity or the Game and Row counts of 10 tables in our db: Game, Team, Arena, Player, Official, PlayerBox, TeamBox, PlayByPlay, StartingLineups, and TeamBoxLineups.
+<img width="1013" height="268" alt="demo" src="https://github.com/user-attachments/assets/92eecada-4548-4272-b17c-eb5ecc9065e4" />
 
 ## Load Player Movement Data
 
