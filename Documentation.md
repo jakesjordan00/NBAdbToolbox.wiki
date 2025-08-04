@@ -34,7 +34,7 @@ This one is easy, just click the 'Build Database' button and the Toolbox will ex
 
 
 # Database Utilities
-<img width="951" height="635" alt="image" src="https://github.com/user-attachments/assets/23ad3dbd-64b8-4f3c-b80d-ccb9b4418041" />
+<img width="951" height="635" alt="image" src="https://github.com/user-attachments/assets/1ab36de6-236f-4f47-9e9f-cc5c8b284c0a" />
 
 Within the Toolbox, the dialog sequence will guide you through the Database Utilities section, but I'll note some important callouts here. As of writing, you need to download the [data files](https://github.com/jakesjordan00/NBAdbToolbox/tree/master/Content/Historic%20Data) for each particular season before you're able to populate it. For 2019-2024 (and onwards), this isn't technically necessary as the Boxscore and PlayByPlay data is made available via endpoint and I could get away with a hardcoded list of GameIDs, but having the data files downloaded acts as a redundancy to any missing data. I'll cover the "missing data" in further detail in another section.
 
