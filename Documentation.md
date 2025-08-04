@@ -82,5 +82,5 @@ As of 08/04/2025, still a work in progress. Ideally, this is made to quickly fix
 Clicking the 'Load Transactions' button will insert all Player trades, signings and waives since July 2015 using the [NBA Player Movement endpoint](https://stats.nba.com/js/data/playermovement/NBA_Player_Movement.json). 
 
 # Library
-The Library section is there to help new users get the hang of the data structure by demonstrating some basic joins with tangible, real-world examples.
+The Library section is there to help new users get the hang of the data structure by demonstrating some basic joins with tangible, real-world examples, as well as providing some helpful resources like the [Data Dictionary](https://github.com/jakesjordan00/NBAdbToolbox/blob/master/Content/Documentation/NBAdb%20Toolbox%20Data%20Dictionary.pdf) and [ERD]()
 
