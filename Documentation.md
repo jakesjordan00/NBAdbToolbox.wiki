@@ -1,12 +1,11 @@
 # Getting Started
 ### So you just opened the Toolbox for the first time! You'll be greeted with something similar to the image below:
-
-<img width="951" height="635" alt="image" src="https://github.com/user-attachments/assets/cd7506e1-85d8-4fbd-9fa4-442f5332955b" />
+<img width="951" height="635" alt="image" src="https://github.com/user-attachments/assets/190ad2a1-b024-4d95-81ed-fbb9aa7b5850" />
 
 **First thing to note is our panel in the middle and that dialog. Upon clicking that 'Create Server/Db Connection' button, you'll be greeted with a popup window pictured in the second image.**
 
 ## Creating a Connection
-<img width="698" height="441" alt="image" src="https://github.com/user-attachments/assets/948fccf5-5a57-4112-9997-c99a3768aedf" />
+<img width="703" height="381" alt="image" src="https://github.com/user-attachments/assets/c908cb6f-8e66-45f7-8b01-6bd60b9761db" />
 
 **Server**: Since my SQL Server instance is hosted locally, I can enter 'localhost'. If I were on another machine/network, I would have to type in my public IP address.
 
@@ -29,8 +28,7 @@ Below are two examples of how I'd connect to the same server and database, the f
 
 ## Build your Database!
 We've now connected to the server and need to build our database. Hopefully, your program should look similar to mine.
-
-<img width="951" height="635" alt="image" src="https://github.com/user-attachments/assets/da7dc1c1-3383-4f1a-974f-132c607360f7" />
+<img width="951" height="635" alt="image" src="https://github.com/user-attachments/assets/a61c495f-8bab-4ead-86d7-8ce3667d2959" />
 
 This one is easy, just click the 'Build Database' button and the Toolbox will execute [build.sql](https://github.com/jakesjordan00/NBAdbToolbox/blob/master/Content/build.sql). The account you're using should be an admin on your server and have permissions on master to get this done. Following this step, we are ready to populate our database!
 
