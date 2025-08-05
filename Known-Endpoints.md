@@ -50,7 +50,7 @@ Shows Scores and game information about any games being played on current day
 
 https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json
 
-# Daily Game Broadcasters
-Shows Broadcasters/Channels for any games being played on current day
+# Daily Game Broadcasts
+Shows Broadcasts/Channels for any games being played on current day
 
 https://cdn.nba.com/static/json/liveData/channels/v2/channels_00.json
