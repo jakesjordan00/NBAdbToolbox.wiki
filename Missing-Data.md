@@ -14,9 +14,9 @@ and [29600370](https://www.nba.com/game/dal-vs-sea-0029600370/play-by-play): Mis
 
 ***
 # 2019
-The 2019 season is a weird one, not even referring to the stoppage...For whatever reason, a slew of games in this season don't have PlayByPlay data available at the expected endpoint. For example, here's the PlayByPlay endpoint for [21900193](https://cdn.nba.com/static/json/liveData/playbyplay/playbyplay_0021900193.json); It works just fine. Now if we try to go to [21900194](https://cdn.nba.com/static/json/liveData/playbyplay/playbyplay_0021900194.json), it says Access Denied. Huh? Whatever.
+The 2019 season is a weird one, not even referring to the stoppage...For whatever reason, a slew of games in this season don't have PlayByPlay data available at the expected endpoint. For example, here's the PlayByPlay endpoint for [21900193](https://cdn.nba.com/static/json/liveData/playbyplay/playbyplay_0021900193.json); It works just fine. Now if we try to go to [21900194](https://cdn.nba.com/static/json/liveData/playbyplay/playbyplay_0021900194.json)...Access Denied! Huh?
 
-That said, we can thankfully access the PlayByPlay data via the data files, which were populated from the [PlayByPlay](https://www.nba.com/game/sas-vs-dal-0021900194/play-by-play) and [Boxscore](https://www.nba.com/game/sas-vs-dal-0021900194/box-score) data within the code for NBA's Game page. To my knowledge, there are 288 games such as these, all being from the 2019-2020 season, and all are accounted for. 
+That said, we can thankfully access the PlayByPlay data via the data files, which were populated from the [PlayByPlay](https://www.nba.com/game/sas-vs-dal-0021900194/play-by-play) and [Boxscore](https://www.nba.com/game/sas-vs-dal-0021900194/box-score) data within the code for NBA's Game page. To my knowledge, there are 288 games such as these, all being from the 2019-2020 season, and all of which are accounted for. 
 
 If you'd like to verify for yourself, here are those 288! [Missing 2019 Games.txt](https://github.com/user-attachments/files/21605093/Missing.2019.Games.txt)
 
