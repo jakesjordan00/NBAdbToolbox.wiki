@@ -1,4 +1,4 @@
-Unfortunately, there are a handful of Games in which the NBA does not have any data for. 
+Unfortunately, there are a handful of Games in which the NBA does not have any data for. Fortunately, it's just _six_ games across 29 seasons, or 
 
 ## 1996
 [29600332](https://www.nba.com/game/gsw-vs-sea-0029600332/play-by-play)
