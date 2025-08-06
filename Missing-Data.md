@@ -1,4 +1,4 @@
-Unfortunately, there are a handful of Games in which the NBA does not have any data for. Fortunately, it's just _six_ games across 29 seasons, or 
+Unfortunately, there are a handful of Games in which the NBA doesn't have any data for. Fortunately, we're talking about just _six_ games across 29 seasons. That's 6 games missing out of 36,702 or just .016%...Not bad!
 
 ## 1996
 [29600332](https://www.nba.com/game/gsw-vs-sea-0029600332/play-by-play)
