@@ -17,6 +17,6 @@ Back in 2022, I wanted to track down NBA data to learn and enhance my SQL skills
 
 Whether this will be your first time using SQL, or if you're a master of your craft, my goal is to make this Toolbox work for **_you_**. If you want to learn SQL, there's no better way than to use a dataset you're passionate about, and if you're a stathead like me, you can rest assured knowing that you're working with the most up to date and true to source data there is for the NBA.
 
-# Trailer and Walkthrough
+# Trailer and Walkthrough (Click image for video)
 [![JJ's NBAdbToolbox Trailer and Walkthrough](https://raw.githubusercontent.com/jakesjordan00/NBAdbToolbox/refs/heads/master/Content/Images/Thumbnail.png)](https://www.youtube.com/watch?v=tt5BOgddyDo)
 
