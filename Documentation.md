@@ -5,6 +5,7 @@
 **First thing to note is our panel in the middle and that dialog. Upon clicking that 'Create Server/Db Connection' button, you'll be greeted with a popup window pictured in the second image.**
 
 ## Creating a Connection
+**IF YOU DO NOT HAVE A SERVER TO CONNECT TO OR ARE EXPERIENCING DIFFICULTY HERE, PLEASE EMAIL ME!! Jakesjordan00@gmail.com**
 <img width="703" height="381" alt="image" src="https://github.com/user-attachments/assets/c908cb6f-8e66-45f7-8b01-6bd60b9761db" />
 
 **Server**: Since my SQL Server instance is hosted locally, I can enter 'localhost'. If I were on another machine/network, I would have to type in my public IP address.
