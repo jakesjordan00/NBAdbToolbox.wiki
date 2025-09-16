@@ -10,7 +10,7 @@ Using SQL Server, NBAdbToolbox is a program that allows users to create, build a
 * Downloads Data Files for 1996-2024 Seasons
 * Shows beginner queries for users to learn data structure and table relationships with tangible, real-world examples
 
-#### Please see [here](https://github.com/jakesjordan00/NBAdbToolbox/wiki/Documentation) for the Documentation page!
+_**Please see [here](https://github.com/jakesjordan00/NBAdbToolbox/wiki/Documentation) for the Documentation page!**_
 # Purpose
 I created the NBAdbToolbox with the idea of "democratizing" NBA game data in a queryable format, with true data integrity.
 
