@@ -61,7 +61,7 @@ Hovering over any underline text will show a popup definition, which I will cove
 Select one or multiple seasons and click the 'Download' button to download each season's data files from [this repo](https://github.com/jakesjordan00/NBAdbToolbox/tree/master/Content/Historic%20Data) and save them to your Toolbox's Historic Data folder.
 
 ## Refresh Current Data
-Clicking 'Refresh Data' will use the [Schedule League V2_1 Endpoint](https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_1.json) to find any games that have been played or started since the last data load or refresh and insert the data for them into our db. Non-functional during offseason.
+Clicking 'Refresh Data' will use the [Schedule League V2_1 Endpoint](https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_1.json) to find any games that have been played or started since the last data load or refresh and insert the data for them into our db.
 
 ## Database Overview
 Clicking anywhere on the Database Overview panel will expand or minimize the Overview section. For each populated Season, the expanded Overview shows Entity or the Game and Row counts of 10 tables in our db: Game, Team, Arena, Player, Official, PlayerBox, TeamBox, PlayByPlay, StartingLineups, and TeamBoxLineups.
