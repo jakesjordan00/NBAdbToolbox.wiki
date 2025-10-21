@@ -1,6 +1,6 @@
 # Getting Started
 ### So you just opened the Toolbox for the first time! You'll be greeted with something similar to the image below:
-<img width="951" height="635" alt="image" src="https://github.com/user-attachments/assets/190ad2a1-b024-4d95-81ed-fbb9aa7b5850" />
+<img width="951" height="635" alt="image" src="https://github.com/user-attachments/assets/7056d5f4-bef2-400b-9b89-b87692d917d1" />
 
 **First thing to note is our panel in the middle and that dialog. Upon clicking that 'Create Server/Db Connection' button, you'll be greeted with a popup window pictured in the second image.**
 
@@ -29,13 +29,15 @@ Below are two examples of how I'd connect to the same server and database, the f
 
 ## Build your Database!
 We've now connected to the server and need to build our database. Hopefully, your program should look similar to mine.
-<img width="951" height="635" alt="image" src="https://github.com/user-attachments/assets/a61c495f-8bab-4ead-86d7-8ce3667d2959" />
+<img width="951" height="635" alt="image" src="https://github.com/user-attachments/assets/dd78baee-85a7-40e6-872f-b091a5c8b18a" />
+
 
 This one is easy, just click the 'Build Database' button and the Toolbox will execute [build.sql](https://github.com/jakesjordan00/NBAdbToolbox/blob/master/Content/build.sql). The account you're using should be an admin on your server and have permissions on master to get this done. Following this step, we are ready to populate our database!
 
 
 # Database Utilities
-<img width="951" height="635" alt="image" src="https://github.com/user-attachments/assets/1ab36de6-236f-4f47-9e9f-cc5c8b284c0a" />
+<img width="951" height="635" alt="image" src="https://github.com/user-attachments/assets/35e40847-a55e-4a73-9348-362531372704" />
+
 
 Within the Toolbox, the dialog sequence will guide you through the Database Utilities section, but I'll note some important callouts here. As of writing, you need to download the [data files](https://github.com/jakesjordan00/NBAdbToolbox/tree/master/Content/Historic%20Data) for each particular season before you're able to populate it. For 2019-2024 (and onwards), this isn't technically necessary as the Boxscore and PlayByPlay data is made available via endpoint and I could get away with a hardcoded list of GameIDs, but having the data files downloaded acts as a redundancy to any missing data. I'll cover the "missing data" in further detail in another section.
 
@@ -83,6 +85,11 @@ As of 10/21/2025, I believe we should be all clear on this front. If not, please
 
 ## Load Player Movement Data
 Clicking the 'Load Transactions' button will insert all Player trades, signings and waives since July 2015 using the [NBA Player Movement endpoint](https://stats.nba.com/js/data/playermovement/NBA_Player_Movement.json). 
+
+
+## Get Schedule
+Clicking the 'Get Schedule' button will insert the 2024-25 schedule and Upsert the 2025-26 schedule. A copy of the 24-25 schedule is stored in this repo and in your Documentation folder, [linked here](https://github.com/jakesjordan00/NBAdbToolbox/blob/master/Content/Documentation/2024%20Schedule.json).   
+The 2025-26 schedule is pulled from the [NBA's endpoint](https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_1.json).
 
 # Library
 The Library section is there to help new users get the hang of the data structure by demonstrating some basic joins with tangible, real-world examples, as well as providing some helpful resources like the [Data Dictionary](https://github.com/jakesjordan00/NBAdbToolbox/blob/master/Content/Documentation/NBAdb%20Toolbox%20Data%20Dictionary.pdf) and [ERD](https://raw.githubusercontent.com/jakesjordan00/NBAdbToolbox/refs/heads/master/Content/Documentation/ERD.png)
