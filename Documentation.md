@@ -79,6 +79,8 @@ Clicking 'Repair Db' will initiate by getting the misaligned Seasons and tables 
 
 As of 08/04/2025, still a work in progress. Ideally, this is made to quickly fix any seasons pulled via Endpoint. If missing a large portion of the season, I'd recommend just trying to populate again; that should resolve most issues.
 
+As of 10/21/2025, I believe we should be all clear on this front. If not, please repopulate that season and/or let me know by emailing jakesjordan00@gmail.com!
+
 ## Load Player Movement Data
 Clicking the 'Load Transactions' button will insert all Player trades, signings and waives since July 2015 using the [NBA Player Movement endpoint](https://stats.nba.com/js/data/playermovement/NBA_Player_Movement.json). 
 
